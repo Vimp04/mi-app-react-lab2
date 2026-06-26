@@ -1,0 +1,504 @@
+/* ============================================================
+   App.css — Estilos del Laboratorio 2: Primeros Componentes JSX
+   ============================================================ */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2.5rem 1.5rem;
+  gap: 2rem;
+}
+
+/* ---------- Header ---------- */
+.app-header {
+  text-align: center;
+  animation: fadeInDown 0.6s ease-out;
+}
+
+.app-title {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+}
+
+.brand-react  { color: #61dafb; }
+.brand-plus   { color: rgba(255,255,255,0.5); font-weight: 300; }
+.brand-vite   {
+  background: linear-gradient(135deg, #646cff 0%, #b366ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.app-subtitle {
+  font-size: 1.2rem;
+  color: rgba(255,255,255,0.85);
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.app-course {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.55);
+  font-style: italic;
+}
+
+/* ---------- Main ---------- */
+.app-main {
+  width: 100%;
+  max-width: 960px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* ---------- Lab Sections ---------- */
+.lab-section {
+  background-color: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 1.8rem;
+  animation: fadeInUp 0.6s ease-out backwards;
+}
+
+.lab-section:nth-child(1) { animation-delay: 0.1s; }
+.lab-section:nth-child(2) { animation-delay: 0.2s; }
+.lab-section:nth-child(3) { animation-delay: 0.3s; }
+.lab-section:nth-child(4) { animation-delay: 0.4s; }
+.lab-section:nth-child(5) { animation-delay: 0.5s; }
+.lab-section:nth-child(6) { animation-delay: 0.6s; }
+
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #b3b8ff;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px dashed rgba(255,255,255,0.15);
+}
+
+/* ---------- Grid 2 columnas ---------- */
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 720px) {
+  .grid-2 { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   Ejercicio 1 — Perfil
+   ============================================================ */
+.perfil {
+  background-color: rgba(97, 218, 251, 0.08);
+  border: 1px solid rgba(97, 218, 251, 0.25);
+  border-radius: 10px;
+  padding: 1.3rem;
+}
+
+.perfil h2 { color: #61dafb; margin-bottom: 0.6rem; font-size: 1.4rem; }
+
+.perfil-profesion    { color: rgba(255,255,255,0.85); margin-bottom: 0.4rem; }
+.perfil-experiencia  { color: rgba(255,255,255,0.7);  margin-bottom: 0.4rem; }
+
+.perfil-disponible {
+  display: inline-block;
+  padding: 0.3em 0.8em;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.disponible-true {
+  background-color: rgba(46, 125, 50, 0.2);
+  color: #66bb6a;
+  border: 1px solid #66bb6a;
+}
+
+.disponible-false {
+  background-color: rgba(198, 40, 40, 0.2);
+  color: #ef5350;
+  border: 1px solid #ef5350;
+}
+
+/* ============================================================
+   Ejercicio 2 — Clima
+   ============================================================ */
+.clima {
+  background-color: rgba(255, 167, 38, 0.08);
+  border: 1px solid rgba(255, 167, 38, 0.25);
+  border-radius: 10px;
+  padding: 1.3rem;
+}
+
+.clima h3 { color: #ffa726; margin-bottom: 0.8rem; font-size: 1.2rem; }
+
+.clima p { margin: 0.3rem 0; color: rgba(255,255,255,0.85); }
+
+.clima-temp          strong { color: #ffe082; }
+.clima-sensacion     strong { color: #ffa726; text-transform: capitalize; }
+.clima-recomendacion { font-style: italic; color: rgba(255,255,255,0.7); }
+
+/* ============================================================
+   Ejercicio 3 — EstadoPedido
+   ============================================================ */
+.estado-pedido {
+  background-color: rgba(100, 108, 255, 0.08);
+  border: 1px solid rgba(100, 108, 255, 0.25);
+  border-radius: 10px;
+  padding: 1.3rem;
+}
+
+.estado-pedido h3 { color: #b3b8ff; margin-bottom: 0.8rem; font-size: 1.2rem; }
+
+.estado-mensaje {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.05rem;
+  color: rgba(255,255,255,0.9);
+}
+
+.estado-icono { font-size: 1.6rem; }
+
+.estado-extra {
+  margin-top: 0.8rem;
+  padding: 0.6em 0.9em;
+  background-color: rgba(100, 108, 255, 0.15);
+  border-left: 3px solid #646cff;
+  border-radius: 4px;
+  color: #b3b8ff;
+  font-size: 0.95rem;
+}
+
+/* ============================================================
+   Ejercicio 4 — MensajeBienvenida
+   ============================================================ */
+.bienvenida {
+  border-radius: 10px;
+  padding: 1.3rem;
+}
+
+.bienvenida-logout {
+  background-color: rgba(198, 40, 40, 0.1);
+  border: 1px solid rgba(198, 40, 40, 0.35);
+  text-align: center;
+}
+
+.bienvenida-login {
+  background-color: rgba(46, 125, 50, 0.1);
+  border: 1px solid rgba(46, 125, 50, 0.35);
+}
+
+.bienvenida h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.bienvenida-logout h3 { color: #ef5350; }
+.bienvenida-login  h3 { color: #66bb6a; }
+
+.bienvenida p { color: rgba(255,255,255,0.85); margin: 0.3rem 0; }
+
+.bienvenida-admin {
+  margin-top: 0.8rem;
+  padding: 0.5em 0.8em;
+  background-color: rgba(255, 215, 0, 0.15);
+  border-left: 3px solid #ffd700;
+  border-radius: 4px;
+  color: #ffe082;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* ============================================================
+   Ejercicio 5 — ListaHabilidades
+   ============================================================ */
+.lista-habilidades {
+  background-color: rgba(155, 89, 182, 0.08);
+  border: 1px solid rgba(155, 89, 182, 0.25);
+  border-radius: 10px;
+  padding: 1.3rem;
+}
+
+.lista-habilidades h3 { color: #ce93d8; margin-bottom: 0.6rem; font-size: 1.2rem; }
+
+.lista-count { color: rgba(255,255,255,0.7); margin-bottom: 0.8rem; font-size: 0.95rem; }
+
+.habilidades-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.habilidad-item {
+  background-color: rgba(155, 89, 182, 0.2);
+  border: 1px solid rgba(155, 89, 182, 0.4);
+  color: #ce93d8;
+  padding: 0.4em 0.9em;
+  border-radius: 6px;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+/* ============================================================
+   Ejercicio 6 — ListaProductos
+   ============================================================ */
+.lista-productos {
+  background-color: rgba(0, 188, 212, 0.06);
+  border: 1px solid rgba(0, 188, 212, 0.25);
+  border-radius: 10px;
+  padding: 1.3rem;
+}
+
+.lista-productos h3 { color: #4dd0e1; margin-bottom: 0.8rem; font-size: 1.2rem; }
+
+.productos-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.productos-table th,
+.productos-table td {
+  padding: 0.6em 0.8em;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.productos-table th {
+  background-color: rgba(0, 188, 212, 0.15);
+  color: #4dd0e1;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.productos-table td.precio {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 600;
+  color: #ffe082;
+}
+
+/* ============================================================
+   Ejercicio 7 — ListaTareas
+   ============================================================ */
+.lista-tareas {
+  background-color: rgba(255, 235, 59, 0.05);
+  border: 1px solid rgba(255, 235, 59, 0.2);
+  border-radius: 10px;
+  padding: 1.3rem;
+}
+
+.lista-tareas h3 { color: #fff176; margin-bottom: 1rem; font-size: 1.2rem; }
+
+.tareas-seccion { margin-bottom: 1.2rem; }
+.tareas-seccion:last-child { margin-bottom: 0; }
+
+.tareas-seccion h4 {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+}
+
+.contador {
+  color: #fff176;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.tareas-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.tarea-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6em 0.9em;
+  background-color: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 6px;
+}
+
+.tarea-titulo { font-size: 0.95rem; }
+
+.tarea-completada { opacity: 0.65; }
+
+.badge-prioridad {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.2em 0.6em;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.tareas-vacia {
+  padding: 0.8em;
+  text-align: center;
+  color: rgba(255,255,255,0.55);
+  font-style: italic;
+  background-color: rgba(255,255,255,0.03);
+  border-radius: 6px;
+}
+
+/* ============================================================
+   Ejercicio 8 — Tarjeta
+   ============================================================ */
+.tarjeta {
+  position: relative;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.tarjeta-destacado-badge {
+  position: absolute;
+  top: -10px;
+  right: 12px;
+  background: linear-gradient(135deg, #646cff 0%, #b366ff 100%);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.25em 0.7em;
+  border-radius: 999px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.tarjeta-titulo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.6rem;
+}
+
+.tarjeta-descripcion {
+  color: rgba(255,255,255,0.75);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.tarjeta-etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.etiqueta-badge {
+  background-color: rgba(100, 108, 255, 0.2);
+  border: 1px solid rgba(100, 108, 255, 0.5);
+  color: #b3b8ff;
+  font-size: 0.8rem;
+  padding: 0.25em 0.7em;
+  border-radius: 999px;
+  font-weight: 500;
+}
+
+/* ============================================================
+   Ejercicio 9 — Dashboard
+   ============================================================ */
+.dashboard-seccion {
+  background-color: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 10px;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.dashboard-seccion:last-child { margin-bottom: 0; }
+
+.dashboard-seccion h3 {
+  font-size: 1.1rem;
+  color: #80cbc4;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px dashed rgba(255,255,255,0.12);
+}
+
+.dashboard-seccion p { margin: 0.3rem 0; color: rgba(255,255,255,0.85); }
+
+.notificaciones-list,
+.actividad-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.notificacion-no-leida::before,
+.notificacion-leida::before {
+  content: '●';
+  margin-right: 0.5em;
+}
+
+.notificacion-no-leida::before { color: #ff7043; }
+.notificacion-leida::before    { color: rgba(255,255,255,0.3); }
+
+.actividad-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5em 0.8em;
+  background-color: rgba(255,255,255,0.03);
+  border-radius: 6px;
+  font-size: 0.92rem;
+}
+
+.actividad-accion { color: rgba(255,255,255,0.9); }
+.actividad-fecha  { color: rgba(255,255,255,0.5); font-family: monospace; font-size: 0.85rem; }
+
+.dashboard-vacio {
+  padding: 0.8em;
+  text-align: center;
+  color: rgba(255,255,255,0.55);
+  font-style: italic;
+}
+
+/* ============================================================
+   Footer
+   ============================================================ */
+.app-footer {
+  margin-top: auto;
+  padding-top: 2rem;
+  color: rgba(255,255,255,0.4);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* ============================================================
+   Animations
+   ============================================================ */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+@media (max-width: 600px) {
+  .app { padding: 1.5rem 1rem; }
+  .lab-section { padding: 1.3rem; }
+}

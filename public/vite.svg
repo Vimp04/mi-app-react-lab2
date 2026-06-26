@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" viewBox="0 0 32 32" width="32" height="32">
+  <title>Vite</title>
+  <defs>
+    <linearGradient id="viteGradient" x1="6" y1="0" x2="26" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#41D1FF"/>
+      <stop offset="1" stop-color="#BD34FE"/>
+    </linearGradient>
+    <linearGradient id="viteGradientInner" x1="12" y1="2" x2="16" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFEA83"/>
+      <stop offset=".08" stop-color="#FFDD35"/>
+      <stop offset="1" stop-color="#FFA800"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#viteGradient)" d="M29.88 6.146-13.16 24.337c-.27.5-.96.502-1.232.003L2.106 6.148c-.3-.548.122-1.223.742-1.137l13.156 1.453a.62.62 0 0 0 .141 0l13.094-1.455c.617-.085 1.042.583.741 1.137z"/>
+  <path fill="url(#viteGradientInner)" d="M22.524 1.096 12.713 3.04a.348.348 0 0 0-.281.32l-.604 10.5a.173.173 0 0 0 .286.146l2.73-2.292a.413.413 0 0 1 .625.071l3.41 5.04a.173.173 0 0 0 .276.02l3.49-3.41a.173.173 0 0 1 .262.02l2.854 3.292a.173.173 0 0 0 .287-.117l.69-9.857a.347.347 0 0 0-.27-.373l-3.93-.795z"/>
+</svg>
